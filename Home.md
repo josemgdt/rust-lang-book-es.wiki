@@ -1,0 +1,64 @@
+Welcome to the rust-lang-book-es wiki!
+
+Previous step: Forking the original work and create a specific branch to work on
+********************************************************************************
+First of all. I (we?) need a repo in my github account: 
+https://github.com/josemgdt/rust-lang-book-es
+
+More github steeps
+******************
+a) https://github.com/rust-lang/book/ forked to https://github.com/josemgdt/rust-lang-book-es 
+b) Creation of spanish-branch "es-master" using the github branch selector from master branch.
+c) Making "es-master" the default branch using "Settings->Branches->Default branch"
+
+I'm not going to use a branch local copy. Instead, I'm going to edit directly on my github repo.
+
+Installation: curl, rustup (rustc, Cargo & folks)
+*************************************************
+curl is a tool to transfer data from or to a server. This tool is not present on my Debian system, but there is an installation package in Synaptic. Here we go!
+
+a) Installation via script. Command: $ curl --proto '=https' --tlsv1.2 https://sh.rustup.rs -sSf | sh
+b) Test: $ rustc --version
+             -> rustc 1.51.0 (2fd73fabe 2021-03-23)  
+                          OK. Rust is working.
+c) README.md states that mdBook is required for build the book:
+             $ cargo install mdbook
+             -> . . . (a lot of output lines later . . .)
+             $ echo $PATH                 # We will have to add Cargo's bin directory to our PATH
+                                                     # This was already done in the Rust installation
+             -> /home/operarcnc/.cargo/bin:/usr/local/bin:  . . . OK
+             $ mdbook -V
+             -> mdbook v0.4.7
+                          OK. mdBook is working.
+                         
+Progress in ./src. Translated files:
+************************************
+This list is updated with each new translated file.
+* First pass: raw translation; without debugging neither style nor spelling
+
+SUMMARY.md
+ch00-00-introduction.md
+ch01-00-getting-started.md
+ch01-01-installation.md
+ch01-02-hello-world.md
+ch01-03-hello-cargo.md
+ch02-00-guessing-game-tutorial.md
+ch03-00-common-programming-concepts.md
+ch03-01-variables-and-mutability.md
+ch03-02-data-types.md
+ch03-03-how-functions-work.md
+ch03-04-comments.md
+ch03-05-control-flow.md
+ch04-00-understanding-ownership.md
+ch04-01-what-is-ownership.md
+ch04-02-references-and-borrowing.md
+
+
+
+* Second step: build book in a local clone of my repository. Hunting for bugs on mdBook syntax
+
+* Third step: debugging style/spelling
+
+
+
+
